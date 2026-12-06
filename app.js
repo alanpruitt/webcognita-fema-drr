@@ -1,0 +1,41 @@
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
+let corpus = [], role = 'ALL', topHits = [];
+const $ = id => document.getElementById(id);
+
+document.querySelectorAll('.role-btn').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.role-btn').forEach(x => { x.classList.remove('active'); x.setAttribute('aria-pressed', 'false'); });
+  b.classList.add('active'); b.setAttribute('aria-pressed', 'true'); role = b.dataset.role; search();
+});
+document.querySelectorAll('.quick-btn').forEach(b => b.onclick = () => { $('q').value = b.dataset.q; search(); });
+$('q').oninput = search;
+
+function search() {
+  const terms = $('q').value.toLowerCase().split(/\s+/).filter(w => w.length > 1);
+  const pool = role === 'ALL' ? corpus : corpus.filter(r => (r.roles || []).includes(role));
+  topHits = pool.map(r => {
+    const hay = `${r.citation} ${r.text}`.toLowerCase();
+    const score = terms.length ? terms.reduce((s, t) => s + (hay.includes(t) ? (r.citation.toLowerCase().includes(t) ? 3 : 1) : 0), 0) : 1;
+    return { r, score };
+  }).filter(x => x.score > 0).sort((a, b) => b.score - a.score).slice(0, 15).map(x => x.r);
+
+  $('results').innerHTML = topHits.map(r => `<article class="card"><div class="row"><strong>${r.citation}</strong><span class="badge">${r.info_type} • ${(r.roles||[]).join(', ')}</span></div><p style="margin:.5rem 0 0;">${r.text.slice(0, 650)}${r.text.length > 650 ? '...' : ''}</p></article>`).join('') || '<p class="card">No matching SSoT records.</p>';
+}
+
+$('askGemma').onclick = async () => {
+  const ctx = topHits.slice(0, 3).map(r => `[${r.citation}] ${r.text.slice(0, 700)}`).join('\n\n');
+  $('gemmaOut').textContent = 'Running air-gapped Gemma audit...';
+  try {
+    const res = await fetch('http://localhost:11434/api/generate', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ model: 'gemma2:2b', stream: false, prompt: `Using ONLY the SSoT below, write a concise Pattern / Rule / Solve audit for query "${$('q').value || 'Disaster Response Registry compliance'}":\n###\n${ctx}\n###` })
+    });
+    const j = await res.json();
+    $('gemmaOut').textContent = j.response || 'No response.';
+  } catch { $('gemmaOut').textContent = 'Local Ollama daemon unreachable at localhost:11434.'; }
+};
+
+fetch('./drr_corpus.json').then(r => r.json()).then(d => {
+  corpus = d.records || [];
+  $('statusBadge').textContent = `Offline Ready: ${corpus.length} SSoT Units`;
+  search();
+});

@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T17:58:11.987901+00:00",
+  "generated_utc": "2026-12-06T17:58:51.346443+00:00",
   "source": "Webcognita LLC FEMA DRR SSoT",
   "records": [
     {
@@ -2606,6 +2606,56 @@
       ],
       "info_type": "44CFRMandate",
       "text": "(a) Upon written request by the Sponsoring Agency DHS will reopen the time period for submission of a request for reimbursement after the Sponsoring Agency has submitted its request for reimbursement, if: (1) The salary or wage rate applicable to the period of an Activation is retroactively changed due to the execution of a collective bargaining agreement, or due to the adoption of a generally applicable State or local law, ordinance or wage order or a cost-of-living adjustment; (2) The Sponsoring Agency or any Participating Agency incurs an additional cost because of a legally-binding determination; or (3) The Deputy Director determines that other extenuating circumstances existed that prevented the Sponsoring Agency from including the adjustment of costs in its original submission. (c) The Sponsoring Agency must notify DHS as early as practicable that it anticipates such a request."
+    },
+    {
+      "id": "rtlt-508-1",
+      "citation": "FEMA NIMS RTLT 508-1 — Type 1 Urban Search & Rescue Task Force",
+      "title": "FEMA NIMS RTLT 508-1 — Type 1 Urban Search & Rescue Task Force",
+      "part": "NIMS",
+      "roles": [
+        "USAR-FIELD",
+        "DRR-ADMIN",
+        "EOC-OPS"
+      ],
+      "info_type": "ResourceTyping",
+      "text": "National US&R Response System Type 1 Task Force (70 personnel) structured for 24-hour collapsed-structure search, technical rescue, medical, canine, and hazmat operations under 44 CFR Part 208."
+    },
+    {
+      "id": "rtlt-509-1",
+      "citation": "FEMA NIMS RTLT 509-1 — Incident Management Team (Type 1 IMT)",
+      "title": "FEMA NIMS RTLT 509-1 — Incident Management Team (Type 1 IMT)",
+      "part": "NIMS",
+      "roles": [
+        "EOC-OPS",
+        "DRR-ADMIN"
+      ],
+      "info_type": "ResourceTyping",
+      "text": "All-Hazards Type 1 Incident Management Team qualified via NIMS Position Task Books (PTBs) to manage complex Type 1 incidents across Command, Operations, Planning, Logistics, and Finance/Administration."
+    },
+    {
+      "id": "rtlt-drr-cred",
+      "citation": "FEMA NIMS Qualification System (NQS) — Disaster Response Registry Credential Verification",
+      "title": "FEMA NIMS Qualification System (NQS) — Disaster Response Registry Credential Verification",
+      "part": "NIMS",
+      "roles": [
+        "DRR-ADMIN",
+        "EOC-OPS",
+        "USAR-FIELD"
+      ],
+      "info_type": "RegistrySOP",
+      "text": "NIMS Responder Qualification System requires verified identity, Authority Having Jurisdiction (AHJ) certification, completed Position Task Book (PTB), and current training prerequisites before deployment check-in (ICS-211)."
+    },
+    {
+      "id": "rtlt-emac-pa",
+      "citation": "FEMA PAPPG & EMAC — Mutual Aid & Disaster Response Registry Reimbursement Audit",
+      "title": "FEMA PAPPG & EMAC — Mutual Aid & Disaster Response Registry Reimbursement Audit",
+      "part": "NIMS",
+      "roles": [
+        "PA-GRANT",
+        "DRR-ADMIN"
+      ],
+      "info_type": "PAPPGPolicy",
+      "text": "To qualify for FEMA Public Assistance reimbursement under 44 CFR § 206.223, deployed registry personnel and typed resources require documented mission assignment, ICS-214 activity logs, and verified credential status."
     }
   ]
 }

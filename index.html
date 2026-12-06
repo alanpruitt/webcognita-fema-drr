@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Webcognita LLC — FEMA Disaster Response Registry (DRR) Edge RAG</title>
+  <style>
+    :root { --bg:#0b1120; --card:#111827; --fg:#f8fafc; --muted:#cbd5e1; --acc:#38bdf8; --bdr:#334155; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--fg); line-height:1.5; }
+    .skip { position:absolute; left:-9999px; } .skip:focus { position:static; display:inline-block; padding:.5rem 1rem; background:var(--acc); color:#000; font-weight:700; }
+    header, main, footer { max-width:1040px; margin:auto; padding:1rem; }
+    .card { background:var(--card); border:1px solid var(--bdr); border-radius:10px; padding:1rem; margin-bottom:1rem; }
+    .row { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.5rem; }
+    .controls { display:flex; flex-wrap:wrap; gap:.45rem; }
+    button, input, select { min-height:44px; padding:.5rem .85rem; border-radius:8px; border:1px solid var(--bdr); background:#1e293b; color:var(--fg); font-size:.95rem; }
+    button { cursor:pointer; font-weight:600; } button.active { background:var(--acc); color:#020617; border-color:var(--acc); }
+    button:focus-visible, input:focus-visible { outline:3px solid var(--acc); outline-offset:2px; }
+    input[type="search"] { width:100%; margin:.5rem 0; }
+    .badge { display:inline-block; padding:.2rem .55rem; border-radius:999px; font-size:.8rem; background:#1e293b; border:1px solid var(--bdr); color:var(--acc); }
+    pre { white-space:pre-wrap; background:#020617; padding:.75rem; border-radius:8px; border:1px solid var(--bdr); font-size:.9rem; }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to main content</a>
+  <header class="row">
+    <div><h1 style="margin:0;font-size:1.25rem;">FEMA Disaster Response Registry (DRR) — Offline Edge RAG</h1><small style="color:var(--muted);">44 CFR • FEMA NIMS RTLT • PAPPG • iiRDS v1.0 Sovereign Engine</small></div>
+    <span id="statusBadge" class="badge" role="status" aria-live="polite">Loading SSoT...</span>
+  </header>
+  <main id="main">
+    <section class="card" aria-label="Registry & Regulatory Search">
+      <div class="controls" role="group" aria-label="iiRDS Role Filter">
+        <button type="button" class="role-btn active" data-role="ALL" aria-pressed="true">All Roles</button>
+        <button type="button" class="role-btn" data-role="DRR-ADMIN" aria-pressed="false">DRR Credentialing</button>
+        <button type="button" class="role-btn" data-role="EOC-OPS" aria-pressed="false">EOC Operations</button>
+        <button type="button" class="role-btn" data-role="PA-GRANT" aria-pressed="false">PA &amp; Mutual Aid</button>
+        <button type="button" class="role-btn" data-role="USAR-FIELD" aria-pressed="false">US&amp;R Field (Part 208)</button>
+      </div>
+      <label for="q" class="skip">Search 44 CFR, NIMS RTLT, or Registry SOPs</label>
+      <input id="q" type="search" placeholder="Search 44 CFR § 206.223, NIMS RTLT, PTB, ICS-211, US&R..." />
+      <div class="controls">
+        <button type="button" class="quick-btn" data-q="206.223">44 CFR § 206.223 Eligible Work</button>
+        <button type="button" class="quick-btn" data-q="Part 208">44 CFR Part 208 US&amp;R</button>
+        <button type="button" class="quick-btn" data-q="RTLT">NIMS Resource Typing</button>
+        <button type="button" class="quick-btn" data-q="Credential Verification">DRR Credential Audit</button>
+      </div>
+    </section>
+    <section class="card" aria-label="Local Edge Gemma Auditor">
+      <div class="row"><strong>Air-Gapped Gemma Clinical/Regulatory Auditor (Pattern / Rule / Solve)</strong><button id="askGemma" type="button">Audit Top SSoT Matches</button></div>
+      <pre id="gemmaOut">Ready for offline 44 CFR / NIMS DRR verification via localhost:11434.</pre>
+    </section>
+    <section id="results" aria-live="polite"></section>
+  </main>
+  <footer style="color:var(--muted);font-size:.85rem;">&copy; 2026 Webcognita LLC • WCAG 2.2 Level AA • Section 508 • NDAA Sec. 889 • iiRDS v1.0 Edge Package</footer>
+  <script src="./app.js"></script>
+</body>
+</html>
