@@ -63,5 +63,163 @@
     ],
     "ans": 1,
     "prs": "Pattern: Category B Emergency Protective Measures eligibility review.\nRule: 44 CFR § 206.225(a)(3) limits eligibility to cost-effective actions that eliminate or lessen immediate life/safety threats or significant additional damage to improved property.\nSolve: Choice B captures the exact regulatory requirement."
+  },
+  {
+    "role": "DRR-ADMIN",
+    "cite": "44 CFR § 208.22 Preparedness Cooperative Agreement process.",
+    "query": "§ 208.22 Preparedness Cooperative Agreement process.",
+    "stem": "Application Process for DRR Funding under Preparedness Cooperative Agreement",
+    "choices": [
+      "A. The Sponsoring Agency must submit an application using the standard form SF-424 and the form specified by the Assistance Officer.",
+      "B. The Sponsoring Agency must submit an application with the form specified by the Assistance Officer, and the Assistant Administrator will determine the award amount.",
+      "C. The Sponsoring Agency must submit a call for Cooperative Agreement amendment applications, and the Assistant Administrator will determine the award amount."
+    ],
+    "ans": 1,
+    "prs": "Pattern: The SSoT excerpt describes the process for applying for funding under the Preparedness Cooperative Agreement program for developing and maintaining DRR. The Sponsoring Agency must submit an application in a specified form. The form and documentation required will be specified by the Assistance Officer. The Assistant Administrator will determine the award amount, and amendments are funded and processed on an annual basis."
+  },
+  {
+    "role": "DRR-ADMIN",
+    "cite": "44 CFR § 206.43 Emergency support teams.",
+    "query": "§ 206.43 Emergency support teams.",
+    "stem": "Disaster Response",
+    "choices": [
+      "A.  ESTs are activated by FEMA and deployed directly to the affected area.",
+      "B.  FEMA requests federal agency personnel to volunteer for temporary duty with the FCO.",
+      "C.  Emergency Support Teams are only activated during a declared national emergency."
+    ],
+    "ans": 1,
+    "prs": "Pattern: FEMA deploys emergency support teams,  Rule: ESTs are activated by FEMA and deployed into an area affected by a major disaster or emergency,  Solve:  ESTs are activated by FEMA based on the disaster declaration and deployed to the affected area."
+  },
+  {
+    "role": "DRR-ADMIN",
+    "cite": "44 CFR § 206.205 Payment of claims.",
+    "query": "§ 206.205 Payment of claims.",
+    "stem": "Payment of Federal share for Small Projects",
+    "choices": [
+      "A.  The recipient makes payment of the Federal share to the subrecipient after approval of funding.",
+      "B.  The recipient must certify completion of small projects and ensure State contribution.",
+      "C.  The Federal payment is not reduced for unspent funds, but failure to complete a project may require refund."
+    ],
+    "ans": 1,
+    "prs": "Pattern: The SSoT excerpt describes the payment process for small projects under FEMA's regulations. Rule: Recipient payment for small projects is made after approval of funding and subsequent subrecipient payment. Solve:  A. The recipient makes payment of the Federal share to the subrecipient after approval of funding."
+  },
+  {
+    "role": "EOC-OPS",
+    "cite": "44 CFR § 206.7 Implementation of assistance from other Federal agencies.",
+    "query": "§ 206.7 Implementation of assistance from other Federal agencies.",
+    "stem": "Mission Assignment Requirements for Disaster Response",
+    "choices": [
+      "A. Written directives with specific tasks, requirements, and criteria are crucial for efficient and effective DRR response.",
+      "B. Oral instructions are sufficient as long as they are confirmed in writing.",
+      "C. Reimbursement is determined by an informal agreement between agencies."
+    ],
+    "ans": 1,
+    "prs": "Pattern: Mission assignments for DRR must be in writing or confirmed in writing, containing details of task, requirements, and criteria.  Reimbursement is only possible after prior approval, and should be specified in the document. \n\nRule: Formal written communication is a requirement for all DRR mission assignments to other federal agencies. \n\nSolve:  A written mission assignment is needed for the EOC-OPS to effectively respond to a disaster."
+  },
+  {
+    "role": "EOC-OPS",
+    "cite": "44 CFR § 206.206 Appeals and arbitrations.",
+    "query": "§ 206.206 Appeals and arbitrations.",
+    "stem": "What is the process for appealing a Public Assistance project decision?",
+    "choices": [
+      "A. Submit a first appeal within the time limits.",
+      "B. Submit a second appeal within the time limits.",
+      "C. File a request for arbitration within 30 calendar days of the withdrawal of the pending appeal."
+    ],
+    "ans": 1,
+    "prs": "Pattern: Appeal process for Public Assistance projects, Rule: ... , Solve:  The answer is based on the provided text about appeals and arbitrations."
+  },
+  {
+    "role": "EOC-OPS",
+    "cite": "44 CFR § 206.42 Responsibilities of coordinating officers.",
+    "query": "§ 206.42 Responsibilities of coordinating officers.",
+    "stem": "Disaster Response and Coordination",
+    "choices": [
+      "A. The FCO coordinates the administration of relief and makes sure all federal agencies are operating within their legal and operational frameworks.",
+      "B. The SCO coordinates state and local disaster relief efforts, acting as the principal point of contact and implementing the state emergency plan.",
+      "C. The FCO utilizes the SCO's guidance to determine the most urgent assistance needs following a major disaster declaration."
+    ],
+    "ans": 1,
+    "prs": "Pattern: The SSoT excerpt provides the framework for FCO, SCO, and Federal Agency coordination during a disaster response. \n\nRule: The role of EOC-OPS is to support the FCO's responsibilities in the operational stage of a disaster. \n\nSolve: To achieve the required preparedness, the EOC-OPS should ensure that all necessary resources and infrastructure are in place to coordinate and manage the response effectively. This could include establishing a clear hierarchy of responsibilities, deploying personnel, developing communication protocols, and executing operational plans."
+  },
+  {
+    "role": "PA-GRANT",
+    "cite": "44 CFR § 206.11 Nondiscrimination in disaster assistance.",
+    "query": "§ 206.11 Nondiscrimination in disaster assistance.",
+    "stem": "disaster response",
+    "choices": [
+      "A. A PA-GRANT program should only be available to qualified individuals of any race, color, religion, nationality, sex, age, or economic status.",
+      "B. All personnel involved in FEMA disaster response must adhere to the provisions of 44 CFR Part 7 (Nondiscrimination) while providing equitable and impartial assistance.",
+      "C.  PA-GRANT programs can be open to individuals of all races, ethnicities, religions, and backgrounds."
+    ],
+    "ans": 1,
+    "prs": "Pattern: 44 CFR Part 7 (Nondiscrimination) - all personnel involved in disaster response must adhere to this regulation. \nRule: Ensure equitable and impartial assistance to all individuals regardless of their race, color, religion, nationality, sex, age, or economic status. \nSolve: PA-GRANT personnel should only serve qualified individuals regardless of background, ensuring equitable and impartial access to resources."
+  },
+  {
+    "role": "PA-GRANT",
+    "cite": "44 CFR § 206.435 Project identification and selection criteria.",
+    "query": "§ 206.435 Project identification and selection criteria.",
+    "stem": "SSoT excerpt on project identification and selection criteria for hazard mitigation",
+    "choices": [
+      "A. Projects must fit within an overall plan for development and hazard mitigation",
+      "B. Projects must have severe detrimental impacts",
+      "C. Projects must reduce future disaster losses"
+    ],
+    "ans": 1,
+    "prs": "Pattern: Select the project identification and selection criteria from the provided excerpt. Rule: The criteria should be consistent with 44 CFR § 206.435. Solve: A. "
+  },
+  {
+    "role": "PA-GRANT",
+    "cite": "44 CFR § 206.112 Registration period.",
+    "query": "§ 206.112 Registration period.",
+    "stem": "Registration period for FEMA Disaster Response Registry (DRR)",
+    "choices": [
+      "A. 60 days following the date of Presidential declaration of major disaster or emergency",
+      "B.  60 days following the date the State requests more time to collect registrations from the affected population",
+      "C. 60 days after the registration period ends"
+    ],
+    "ans": 0,
+    "prs": "Pattern: ...Registration period ...",
+    "rule": "FEMA Disaster Response Registry (DRR) requires registration within 60 days of the Presidential declaration of a major disaster or emergency.",
+    "solve": "The registration period for the DRR is 60 days following the date of the Presidential declaration of a major disaster or emergency. This period may be extended if the State requests more time or if necessary to establish the same deadline for contiguous counties or States."
+  },
+  {
+    "role": "USAR-FIELD",
+    "cite": "44 CFR § 208.7 Enforcement.",
+    "query": "§ 208.7 Enforcement.",
+    "stem": "Disaster Response",
+    "choices": [
+      "A.  The DRR must ensure compliance with all applicable regulations and enforcement remedies.",
+      "B.  The DRR may use administrative sanctions as a first line of defense for noncompliance.",
+      "C.  The DRR should refer to E.O. 12549 for potential debarment and suspension actions."
+    ],
+    "ans": 1,
+    "prs": "Pattern: Enforcement of FEMA DRR requirements, Rule: Regulatory compliance and sanctions outlined in CFR, Solve: Identify appropriate enforcement actions for non-compliance"
+  },
+  {
+    "role": "USAR-FIELD",
+    "cite": "44 CFR § 208.32 Definitions of terms used in this subpart.",
+    "query": "§ 208.32 Definitions of terms used in this subpart.",
+    "stem": "Mobilization",
+    "choices": [
+      "A.  Mobilization refers to the process of assembling equipment and personnel in response to an Alert or Activation.",
+      "B.  Mobilization is defined as a pre-incident state of readiness following DHS termination of an activation.",
+      "C.  Mobilization is the process of returning personnel and equipment to a pre-incident state of readiness after DHS terminates an Activation."
+    ],
+    "ans": 1,
+    "prs": "Pattern: ...\nRule: The query is for the definition of the term 'Mobilization'. \nSolve: The definition of 'Mobilization' in the provided excerpt is 'the process of assembling equipment and personnel in response to an Alert or Activation.' Therefore, the correct answer is (A).\n"
+  },
+  {
+    "role": "USAR-FIELD",
+    "cite": "44 CFR § 208.36 Reimbursement for Alert.",
+    "query": "§ 208.36 Reimbursement for Alert.",
+    "stem": "Cost reimbursement for a FEMA Alert.",
+    "choices": [
+      "A.  USAR-FIELD costs incurred during an Alert will be reimbursed up to the limit specified in the Alert Order.",
+      "B.  Food and beverages for Task Force Members and Support Specialists during an Alert will be reimbursed at the federal meal allowance for the specific location.",
+      "C.  USAR-FIELD costs related to aircraft or equipment purchases are not eligible for reimbursement during an Alert."
+    ],
+    "ans": 1,
+    "prs": "Pattern: Identify specific reimbursement details for USAR-FIELD costs during a FEMA Alert.  \nRule: Review the SSoT excerpt for specific cost categories and reimbursement limitations.  \nSolve: The excerpt outlines reimbursement for personnel, transportation, and administrative costs, as well as limitations on non-allowable costs like aircraft and equipment purchases.  "
   }
 ]
