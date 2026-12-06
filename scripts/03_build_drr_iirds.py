@@ -38,6 +38,11 @@ for fn in sorted(os.listdir(RAW_ECFR)):
             "text": body
         })
 
+rtlt_p = os.path.join(BASE, "raw_ssot", "rtlt", "nims_rtlt_ssot.json")
+if os.path.exists(rtlt_p):
+    for r in json.load(open(rtlt_p, encoding="utf-8")):
+        records.append({"id": r["id"], "citation": r["citation"], "title": r["citation"], "part": "NIMS", "roles": r["roles"], "info_type": r["info_type"], "text": r["text"]})
+
 os.makedirs(os.path.dirname(PWA_OUT), exist_ok=True)
 json.dump({"generated_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(), "source": "Webcognita LLC FEMA DRR SSoT", "records": records}, open(PWA_OUT, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
 
