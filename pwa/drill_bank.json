@@ -1,0 +1,67 @@
+[
+  {
+    "role": "PA-GRANT",
+    "cite": "44 CFR § 206.223(a)",
+    "query": "206.223",
+    "stem": "Under 44 CFR § 206.223(a), which three baseline criteria must an item of work satisfy to be eligible for FEMA Public Assistance financial assistance?",
+    "choices": [
+      "A. Required as a result of the declared event, located within the designated area (except sheltering/evacuation), and the legal responsibility of an eligible applicant.",
+      "B. Pre-approved in the state mitigation plan at least 5 years prior, performed by federal contractors, and exceeding $1M in damages.",
+      "C. Located strictly inside municipal city limits, insured at 100% replacement value, and submitted within 48 hours of landfall."
+    ],
+    "ans": 0,
+    "prs": "Pattern: Public Assistance general work eligibility audit.\nRule: 44 CFR § 206.223(a)(1)–(3) require event-caused damage, location within the designated area (with an exception for sheltering/evacuation), and legal responsibility of an eligible applicant.\nSolve: Choice A states the exact statutory triad."
+  },
+  {
+    "role": "DRR-ADMIN",
+    "cite": "FEMA NIMS RTLT — Qualification & Credentialing",
+    "query": "Credential Verification",
+    "stem": "Before assigning a deployed responder to an ICS position during incident check-in (ICS-211), what must a Disaster Response Registry (DRR) credentialing officer verify under NIMS RTLT standards?",
+    "choices": [
+      "A. Only a valid state driver's license and verbal confirmation of prior disaster deployment.",
+      "B. Verified identity, Authority Having Jurisdiction (AHJ) affiliation/certification, completed Position Task Book (PTB) or EOC Skillset, and current training prerequisites.",
+      "C. Federal GS-13 employment status and an active top-secret security clearance."
+    ],
+    "ans": 1,
+    "prs": "Pattern: NIMS Responder Qualification System (NQS) and DRR check-in verification.\nRule: FEMA NIMS RTLT Job Titles, Position Qualifications, PTBs, and EOC Skillsets validate identity, AHJ attributes/privileges, and documented task completion.\nSolve: Choice B ensures compliant credentialing and protects mutual-aid reimbursement."
+  },
+  {
+    "role": "EOC-OPS",
+    "cite": "FEMA NIMS RTLT — Resource Typing Definitions",
+    "query": "RTLT",
+    "stem": "In EOC logistics and resource ordering, what is the primary operational function of FEMA NIMS Resource Typing Definitions?",
+    "choices": [
+      "A. Categorizing equipment, teams, and units by measurable capability and performance levels so requested resources match incident needs.",
+      "B. Assigning fixed federal dollar reimbursement rates to local utility repairs.",
+      "C. Replacing the Incident Command System (ICS) with centralized state procurement."
+    ],
+    "ans": 0,
+    "prs": "Pattern: EOC resource ordering and capability matching.\nRule: FEMA NIMS RTLT Resource Typing Definitions establish measurable capability and performance standards for equipment, teams, and units.\nSolve: Choice A enables interoperable ordering across jurisdictions."
+  },
+  {
+    "role": "USAR-FIELD",
+    "cite": "44 CFR Part 208 & NIMS RTLT 508-1",
+    "query": "Part 208",
+    "stem": "How is a National Urban Search & Rescue (US&R) Response System Type 1 Task Force structured for deployment under 44 CFR Part 208 and NIMS RTLT 508-1?",
+    "choices": [
+      "A. A 15-person daytime-only reconnaissance squad limited to swiftwater rescue.",
+      "B. A 70-person multidisciplinary task force equipped for 24-hour collapsed-structure search, technical rescue, medical, canine, and hazmat operations.",
+      "C. A state-funded debris-removal contractor operating exclusively after Category A closeout."
+    ],
+    "ans": 1,
+    "prs": "Pattern: National US&R Response System Task Force capability verification.\nRule: 44 CFR Part 208 and NIMS RTLT 508-1 define a Type 1 US&R Task Force as 70 personnel capable of continuous 24-hour technical search and rescue.\nSolve: Choice B matches the federal Type 1 deployment standard."
+  },
+  {
+    "role": "PA-GRANT",
+    "cite": "44 CFR § 206.225(a) & PAPPG",
+    "query": "206.225",
+    "stem": "To qualify as eligible Category B Emergency Protective Measures under 44 CFR § 206.225(a), what threshold must the work meet?",
+    "choices": [
+      "A. Permanently upgrade infrastructure to post-disaster building codes regardless of immediate hazard.",
+      "B. Eliminate or lessen immediate threats to life, public health, or safety, or immediate threats of significant additional damage to improved property through cost-effective measures.",
+      "C. Restore agricultural irrigation canals used exclusively for commercial crop production."
+    ],
+    "ans": 1,
+    "prs": "Pattern: Category B Emergency Protective Measures eligibility review.\nRule: 44 CFR § 206.225(a)(3) limits eligibility to cost-effective actions that eliminate or lessen immediate life/safety threats or significant additional damage to improved property.\nSolve: Choice B captures the exact regulatory requirement."
+  }
+]
