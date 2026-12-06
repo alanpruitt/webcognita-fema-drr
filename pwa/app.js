@@ -46,7 +46,9 @@ $('askGemma').onclick = async () => {
     });
     const j = await res.json();
     $('gemmaOut').textContent = j.response || 'No response.';
-  } catch { $('gemmaOut').textContent = 'Local Ollama daemon unreachable at localhost:11434.'; }
+  } catch (e) { $("out").textContent = "LIVE DEMO MODE (Cloud Browser): Instant SSoT search, iiRDS role filtering, Pattern / Rule / Solve drills, and field audit checklists are 100% active right here in your browser.
+
+AIR-GAPPED AI AUDITOR: Live generative auditing runs offline via local Ollama (Gemma) on Webcognita edge hardware (localhost:11434) with zero cloud telemetry, zero API fees, and strict SSoT-only grounding. Contact Webcognita LLC (webcognita.com) to schedule a live air-gapped edge demonstration."; }
 };
 
 fetch('./drr_corpus.json').then(r => r.json()).then(d => {
