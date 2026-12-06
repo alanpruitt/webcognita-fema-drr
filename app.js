@@ -6,7 +6,14 @@ document.querySelectorAll('.role-btn').forEach(b => b.onclick = () => {
   document.querySelectorAll('.role-btn').forEach(x => { x.classList.remove('active'); x.setAttribute('aria-pressed', 'false'); });
   b.classList.add('active'); b.setAttribute('aria-pressed', 'true'); role = b.dataset.role; search();
 });
-document.querySelectorAll('.quick-btn').forEach(b => b.onclick = () => { $('q').value = b.dataset.q; search(); });
+document.querySelectorAll('.quick-btn').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.role-btn').forEach(x => { const all = x.dataset.role === 'ALL'; x.classList.toggle('active', all); x.setAttribute('aria-pressed', String(all)); });
+  document.querySelectorAll('.quick-btn').forEach(x => x.classList.toggle('active', x === b));
+  role = 'ALL';
+  $('q').value = b.dataset.q;
+  search();
+  $('results').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+});
 $('q').oninput = search;
 
 function search() {
