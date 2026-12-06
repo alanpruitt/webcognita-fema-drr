@@ -14,7 +14,15 @@ document.querySelectorAll('.quick-btn').forEach(b => b.onclick = () => {
   search();
   $('results').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 });
-$('q').oninput = search;
+$('q').oninput = () => { document.querySelectorAll('.quick-btn').forEach(x => x.classList.remove('active')); search(); };
+if ($('clearSearchBtn')) {
+  $('clearSearchBtn').onclick = () => {
+    $('q').value = '';
+    document.querySelectorAll('.quick-btn').forEach(x => x.classList.remove('active'));
+    search();
+    $('q').focus();
+  };
+}
 
 function search() {
   const terms = $('q').value.toLowerCase().split(/\s+/).filter(w => w.length > 1);
