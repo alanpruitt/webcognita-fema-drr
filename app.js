@@ -1,3 +1,4 @@
+if ($('nightToggle')) { $('nightToggle').onclick = () => { const n = document.body.classList.toggle('cockpit-night'); $('nightToggle').setAttribute('aria-pressed', String(n)); }; }
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
 let corpus = [], role = 'ALL', topHits = [];
 const $ = id => document.getElementById(id);

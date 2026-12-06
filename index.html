@@ -19,12 +19,15 @@
     input[type="search"] { width:100%; margin:.5rem 0; }
     .badge { display:inline-block; padding:.2rem .55rem; border-radius:999px; font-size:.8rem; background:#1e293b; border:1px solid var(--bdr); color:var(--acc); }
     pre { white-space:pre-wrap; background:#020617; padding:.75rem; border-radius:8px; border:1px solid var(--bdr); font-size:.9rem; }
+      body.cockpit-night { --bg:#050000; --surface:#140202; --text:#ff8080; --muted:#ff6666; --accent:#ff9999; --border:#991b1b; --badge:#260303; background:#050000; color:#ff8080; }
+    body.cockpit-night .card, body.cockpit-night section, body.cockpit-night input, body.cockpit-night button { background:#140202; color:#ff8080; border-color:#991b1b; }
   </style>
 </head>
 <body>
   <a href="#main" class="skip">Skip to main content</a>
   <header class="row">
-    <div><h1 style="margin:0;font-size:1.25rem;">FEMA Disaster Response Registry (DRR) — Offline Edge RAG</h1><small style="color:var(--muted);">44 CFR • FEMA NIMS RTLT • PAPPG • iiRDS v1.0 Sovereign Engine</small></div>
+    <div><h1 style="margin:0;font-size:1.25rem;">FEMA Disaster Response Registry (DRR) — Offline Edge RAG</h1>
+    <button id="nightToggle" type="button" aria-pressed="false" style="margin-bottom:.75rem;">EOC Night-Ops Mode</button><small style="color:var(--muted);">44 CFR • FEMA NIMS RTLT • PAPPG • iiRDS v1.0 Sovereign Engine</small></div>
     <span id="statusBadge" class="badge" role="status" aria-live="polite">Loading SSoT...</span>
   </header>
   <main id="main">
