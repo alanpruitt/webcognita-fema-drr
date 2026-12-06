@@ -1,7 +1,7 @@
-if ($('nightToggle')) { $('nightToggle').onclick = () => { const n = document.body.classList.toggle('cockpit-night'); $('nightToggle').setAttribute('aria-pressed', String(n)); }; }
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
 let corpus = [], role = 'ALL', topHits = [];
 const $ = id => document.getElementById(id);
+if ($('nightToggle')) { $('nightToggle').onclick = () => { const n = document.body.classList.toggle('cockpit-night'); $('nightToggle').setAttribute('aria-pressed', String(n)); }; }
 
 document.querySelectorAll('.role-btn').forEach(b => b.onclick = () => {
   document.querySelectorAll('.role-btn').forEach(x => { x.classList.remove('active'); x.setAttribute('aria-pressed', 'false'); });
@@ -47,7 +47,7 @@ $('askGemma').onclick = async () => {
     });
     const j = await res.json();
     $('gemmaOut').textContent = j.response || 'No response.';
-  } catch (e) { $("out").textContent = "LIVE DEMO MODE (Cloud Browser): Instant SSoT search, iiRDS role filtering, Pattern / Rule / Solve drills, and field audit checklists are 100% active right here in your browser.
+  } catch (e) { $("gemmaOut").textContent = "LIVE DEMO MODE (Cloud Browser): Instant SSoT search, iiRDS role filtering, Pattern / Rule / Solve drills, and field audit checklists are 100% active right here in your browser.
 
 AIR-GAPPED AI AUDITOR: Live generative auditing runs offline via local Ollama (Gemma) on Webcognita edge hardware (localhost:11434) with zero cloud telemetry, zero API fees, and strict SSoT-only grounding. Contact Webcognita LLC (webcognita.com) to schedule a live air-gapped edge demonstration."; }
 };
