@@ -1,0 +1,4 @@
+raw_ssot/
+build/
+__pycache__/
+*.pyc
