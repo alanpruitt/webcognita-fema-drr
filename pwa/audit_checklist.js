@@ -15,8 +15,8 @@
 
   const sec = document.createElement('section');
   sec.className = 'card';
-  sec.setAttribute('aria-label', 'Offline Field Check-In and PA Reimbursement Audit Checklist');
-  sec.innerHTML = `<div class="row" style="margin-bottom:0.5rem;"><h2 style="margin:0;font-size:1.05rem;">Field Check-In (ICS-211) &amp; PA Audit Checklist</h2><span id="auditCount" class="badge">0 / ${ITEMS.length} Verified</span></div><div class="controls" style="margin-bottom:0.6rem;"><input id="auditIncident" type="text" placeholder="Incident / DR# (e.g., FEMA-4899-DR)" value="${state.incident||''}" style="flex:1;min-width:190px;" /><input id="auditUnit" type="text" placeholder="Resource / Unit ID (e.g., USAR-TF1)" value="${state.unit||''}" style="flex:1;min-width:190px;" /></div><div id="auditList" style="display:grid;gap:0.45rem;"></div><div class="controls" style="margin-top:0.75rem;"><button id="auditExport" type="button">Export JSON Audit Log</button><button id="auditReset" type="button">Reset for Next Resource</button></div>`;
+  sec.setAttribute('aria-labelledby', 'audit-checklist-heading');
+  sec.innerHTML = `<div class="row" style="margin-bottom:0.5rem;"><h2 id="audit-checklist-heading" style="margin:0;font-size:1.05rem;">Field Check-In (ICS-211) &amp; PA Audit Checklist</h2><span id="auditCount" class="badge">0 / ${ITEMS.length} Verified</span></div><div class="controls" style="margin-bottom:0.65rem;"><div class="field-group"><label for="auditIncident" class="field-label">Incident / Declaration Number</label><input id="auditIncident" type="text" placeholder="e.g., FEMA-4899-DR" value="${(state.incident||'').replace(/"/g, '&quot;')}" /></div><div class="field-group"><label for="auditUnit" class="field-label">Resource / Unit Identifier</label><input id="auditUnit" type="text" placeholder="e.g., USAR-TF1" value="${(state.unit||'').replace(/"/g, '&quot;')}" /></div></div><div id="auditList" style="display:grid;gap:0.45rem;"></div><div class="controls" style="margin-top:0.75rem;"><button id="auditExport" type="button">Export JSON Audit Log</button><button id="auditReset" type="button">Reset for Next Resource</button></div>`;
   main.insertBefore(sec, byId('results'));
 
   function save() {
@@ -28,7 +28,7 @@
   }
 
   function render() {
-    byId('auditList').innerHTML = ITEMS.map(it => `<label style="display:flex;align-items:flex-start;gap:0.6rem;padding:0.5rem;border:1px solid #334155;border-radius:8px;cursor:pointer;"><input type="checkbox" data-id="${it.id}" ${state.checked[it.id] ? 'checked' : ''} style="min-height:22px;width:22px;margin-top:2px;" /><span><span class="badge" style="margin-right:0.4rem;">${it.role}</span>${it.label}</span></label>`).join('');
+    byId('auditList').innerHTML = ITEMS.map(it => `<label for="cb-${it.id}" style="display:flex;align-items:flex-start;gap:0.6rem;padding:0.5rem;border:1px solid var(--bdr);border-radius:8px;cursor:pointer;"><input id="cb-${it.id}" type="checkbox" data-id="${it.id}" ${state.checked[it.id] ? 'checked' : ''} style="min-block-size:24px;min-inline-size:24px;margin-top:2px;" /><span><span class="badge" style="margin-right:0.4rem;">${it.role}</span>${it.label}</span></label>`).join('');
     byId('auditList').querySelectorAll('input[type="checkbox"]').forEach(cb => cb.onchange = () => { state.checked[cb.dataset.id] = cb.checked; save(); });
     save();
   }
